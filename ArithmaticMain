@@ -1,0 +1,10 @@
+import ArithmaticFun
+
+No1= int(input("Enter a number: "))
+No2= int(input("Enter a number: "))
+     
+print("Addition is :", ArithmaticFun.Add(No1, No2))
+print("Subtraction is :", ArithmaticFun.Sub(No1, No2))
+print("Multiplication is :", ArithmaticFun.Mul(No1, No2))
+print("Division is :", ArithmaticFun.Div(No1, No2))
+
